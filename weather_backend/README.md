@@ -28,5 +28,3 @@ backend lesson.
 There is no login. The app makes a random `device_id` once and keeps it on
 the phone, so each phone only sees its own cities.
 
-Note: `GET /feedback` is open to anyone who knows the URL. That's fine for
-the class project, but remove it before a real release.
