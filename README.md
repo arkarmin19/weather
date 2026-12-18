@@ -58,8 +58,7 @@ doesn't need this.
 
 # Weather backend (Node + Express + TiDB)
 
-Stores the app's saved cities and feedback. Same setup as the CSC452
-backend lesson.
+Stores the app's saved cities and feedback. 
 
 ## Set up
 
